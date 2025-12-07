@@ -1,0 +1,23 @@
+{
+    "ollama": {
+        "host": "localhost",
+        "port": 11434,
+        "model": "gemma3:270m"
+    },
+    "arxiv": {
+        "max_papers_per_topic": 50,
+        "refresh_interval_minutes": 60
+    },
+    "topics": [
+        {"name": "Machine Learning", "category": "cs.LG"},
+        {"name": "Computer Vision", "category": "cs.CV"},
+        {"name": "NLP", "category": "cs.CL"},
+        {"name": "AI General", "category": "cs.AI"},
+        {"name": "Robotics", "category": "cs.RO"},
+        {"name": "Neural/Evolutionary", "category": "cs.NE"},
+        {"name": "Stat ML", "category": "stat.ML"},
+        {"name": "Physics AI", "category": "physics.comp-ph"},
+        {"name": "Quantum Computing", "category": "quant-ph"},
+        {"name": "Math Optimization", "category": "math.OC"}
+    ]
+}

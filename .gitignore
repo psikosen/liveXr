@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+
+# IDE
+.idea/
+.vscode/
+*.xcodeproj/
+*.xcworkspace/
+
+# Compiled
+*.o
+*.a
+*.so
+*.dylib
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# ImGui config
+imgui.ini
